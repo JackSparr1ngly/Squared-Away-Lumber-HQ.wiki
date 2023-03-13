@@ -1,0 +1,1 @@
+Here at Squared Away we do things against the traditional. Our mission statement is to make things happen for the working people.Our tradesman & carpenters! I performed a walkthrough with a customer and recieved the ide of 3d photography photos being turned into blueprint drawings for specs. So here we are & here we begin
